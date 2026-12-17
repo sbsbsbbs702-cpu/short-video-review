@@ -1,0 +1,4 @@
+interface:
+  display_name: "短视频爆款分析"
+  short_description: "从陌生观众视角直说哪里想划走，估算爆款潜力，比较创意路线并逐句改片"
+  default_prompt: "用 $short-video-review 看这条视频。像陌生观众一样直说第几秒想划走、信不信、会不会转发。估计爆款概率和留存，给两个不同方向，选一个写清删哪句、换哪镜、怎么开头和收尾。"
